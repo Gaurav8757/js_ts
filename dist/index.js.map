@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "file": "index.js",
+    "sourceRoot": "",
+    "sources": [
+        "../ts/index.ts"
+    ],
+    "names": [],
+    "mappings": "AAAA,IAAI,IAAI,GAAW,QAAQ,CAAC;AAC5B,OAAO,CAAC,GAAG,CAAC,IAAI,CAAC,CAAC"
+}
