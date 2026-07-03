@@ -10,5 +10,10 @@ const vehicle = {
     }
 };
 vehicle.printdetails();
-export {};
+import { Calculator } from "./calculator/calculator.js";
+const calc = Calculator();
+console.log(calc.add(1, 2));
+console.log(calc.sub(1, 2));
+console.log(calc.mul(1, 2));
+console.log(calc.div(1, 2));
 //# sourceMappingURL=index.js.map
